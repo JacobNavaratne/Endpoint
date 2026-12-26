@@ -1,16 +1,76 @@
 ---
+const title = 'Endpoint';
 ---
 
+<!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="description" content="Endpoint YSWS — coming soon to a club near you." />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <main>
+      <img src="/logo.png" alt="Endpoint" width="662" height="343" />
+      <p>Coming to a <a href="https://clubs.hackclub.com/" target="_blank" rel="noopener noreferrer">Club</a> near you!</p>
+    </main>
+  </body>
 </html>
+
+<style is:global>
+  :root {
+    --navy-900: #092e5c;
+    --navy-800: #0e2a51;
+    --slate-600: #3e5574;
+    --slate-500: #657790;
+    --slate-400: #8492a6;
+    --slate-300: #9da8b8;
+    --slate-200: #b1b9c6;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    height: 100%;
+    margin: 0;
+  }
+
+  body {
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: var(--slate-200);
+    color: var(--navy-900);
+    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+    text-align: center;
+  }
+
+  img {
+    width: min(420px, 80vw);
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+
+  p {
+    margin: 24px 0 0;
+    font-size: clamp(20px, 4vw, 32px);
+    font-weight: 600;
+  }
+
+  a {
+    color: var(--navy-900);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+
+  a:hover {
+    color: var(--slate-600);
+  }
+</style>

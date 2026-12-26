@@ -1,4 +1,6 @@
 ---
+import '../styles/global.css';
+
 const title = 'Endpoint';
 ---
 
@@ -20,37 +22,7 @@ const title = 'Endpoint';
   </body>
 </html>
 
-<style is:global>
-  :root {
-    --navy-900: #092e5c;
-    --navy-800: #0e2a51;
-    --slate-600: #3e5574;
-    --slate-500: #657790;
-    --slate-400: #8492a6;
-    --slate-300: #9da8b8;
-    --slate-200: #b1b9c6;
-  }
-
-  * {
-    box-sizing: border-box;
-  }
-
-  html,
-  body {
-    height: 100%;
-    margin: 0;
-  }
-
-  body {
-    display: grid;
-    place-items: center;
-    padding: 24px;
-    background: var(--slate-200);
-    color: var(--navy-900);
-    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
-    text-align: center;
-  }
-
+<style>
   img {
     width: min(420px, 80vw);
     height: auto;

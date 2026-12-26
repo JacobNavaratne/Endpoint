@@ -37,6 +37,11 @@ astro.config.mjs   Astro config
 ## Brand
 
 - **Logo:** `assets/logo.png` (tight) and `assets/logo-padded.png` (with clear space).
+- **Font:** Phantom Sans 0.8 (Hack Club's brand typeface), self-hosted in
+  `public/fonts/phantom-sans/`, loaded via `src/styles/global.css` and applied
+  to everything through `--font-sans`. It is commercial/proprietary, not
+  MIT-licensed: see `public/fonts/phantom-sans/LICENSE.txt` and
+  `THIRD_PARTY_NOTICES.md`.
 - **Palette** (deep navy to pale grey-blue):
 
   | Hex | Name |

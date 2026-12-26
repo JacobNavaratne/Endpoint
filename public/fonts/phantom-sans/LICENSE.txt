@@ -1,0 +1,25 @@
+Phantom Sans 0.8
+===============
+
+Copyright 2018 PhantomFoundry. Phantom Sans is a trademark of PhantomFoundry.
+Designed by Jean-Baptiste Morizot (http://phantom-foundry.com).
+
+Source files: https://assets.hackclub.com/fonts/Phantom_Sans_0.8/
+Obtained via the Hack Club brand kit: https://hackclub.com/brand
+
+LICENCE NOTICE
+--------------
+
+Phantom Sans is a commercial typeface by Phantom Foundry. It is NOT open
+source and is NOT covered by the MIT licence that applies to the code in
+this repository (see the root LICENSE file).
+
+The files here are Hack Club's brand typeface, redistributed for use on
+Hack Club projects in line with the Hack Club brand guidelines. If you are
+not working on an official Hack Club project, do not reuse these font
+files; licence Phantom Sans directly from Phantom Foundry
+(https://www.futurefonts.com/phantom-foundry/phantom-sans).
+
+See also: https://github.com/hackclub/design (packages/css-base/README.md:
+"The font files are Hack Club's brand typefaces and are not covered by
+this package's MIT license.")

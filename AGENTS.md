@@ -1,22 +1,66 @@
-## Development
+# AGENTS.md — Endpoint
 
-When starting the dev server, use background mode:
+Guidance for coding agents working in this repository. `CLAUDE.md` imports this file.
+
+## Project
+
+- **Endpoint** — a website built with **Astro 7** (minimal template, TypeScript, no UI framework unless added deliberately).
+- Repo: `JacobNavaratne/Endpoint` (public). Main branch: `main`.
+- Package manager: **npm** (`package-lock.json` is committed). Do not switch to pnpm/yarn/bun.
+- Node: `>=22.23.4`.
+
+## Commands
+
+```sh
+npm run dev       # dev server
+npm run build     # production build to dist/
+npm run preview   # preview the production build
+npm run astro -- <args>
+```
+
+When starting the dev server from an agent session, use background mode
+(`astro dev --background`); manage it with `astro dev stop|status|logs`.
+
+## Layout
 
 ```
-astro dev --background
+assets/            brand assets + palette docs (not served publicly)
+  logo.png         main logo, no padding (662x343)
+  logo-padded.png  main logo with padding (827x534)
+  PALETTE.md       colour palette reference
+  palette.html     click-to-copy swatch page (open in a browser)
+public/            static files copied as-is (favicon lives here)
+src/pages/         Astro pages and routes
+astro.config.mjs   Astro config
 ```
 
-Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
+## Brand
 
-## Documentation
+- **Logo:** `assets/logo.png` (tight) and `assets/logo-padded.png` (with clear space).
+- **Palette** (deep navy to pale grey-blue):
 
-Full documentation: https://docs.astro.build
+  | Hex | Name |
+  | --- | ---- |
+  | `#092E5C` | Navy 900 — primary brand / hero |
+  | `#0E2A51` | Navy 800 — secondary dark surface |
+  | `#3E5574` | Slate 600 — mid-dark UI, borders |
+  | `#657790` | Slate 500 — secondary text, icons |
+  | `#8492A6` | Slate 400 — muted text, dividers |
+  | `#9DA8B8` | Slate 300 — subtle backgrounds, disabled |
+  | `#B1B9C6` | Slate 200 — page background, card tints |
 
-Consult these guides before working on related tasks:
+  Full details in `assets/PALETTE.md`. Keep colours in one place (CSS custom
+  properties) rather than scattering hex values through components.
 
-- [Adding pages, dynamic routes, or middleware](https://docs.astro.build/en/guides/routing/)
-- [Working with Astro components](https://docs.astro.build/en/basics/astro-components/)
-- [Using React, Vue, Svelte, or other framework components](https://docs.astro.build/en/guides/framework-components/)
-- [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
-- [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
-- [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+## Conventions
+
+- **Commits:** Conventional Commits (`feat:`, `fix:`, `chore:`, `docs:`, `refactor:`, `style:`, `test:`), scope optional e.g. `chore(assets): ...`.
+- **Push to `main`** once work is verified (build passes).
+- **Images:** keep source logos in `assets/`; copy to `public/` (or import from `src/`) only what the site actually serves.
+- **No em dashes** in user-facing copy.
+- Keep dependencies minimal; add integrations only when needed.
+
+## Allowed work
+
+Unless told otherwise, agents may edit source files, run `npm run build` /
+`npm run dev`, commit, and push to `main`.
